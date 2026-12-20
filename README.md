@@ -37,7 +37,7 @@
 
 1. Clique no ícone do Tampermonkey → **"Criar um novo script"**.
 2. Apague o conteúdo padrão.
-3. Cole o conteúdo do arquivo [`geoguessr-streetview-info.user.js`](./geoguessr-streetview-info.user.js) deste repositório.
+3. Cole o conteúdo do arquivo [`script.js`](./script.js) deste repositório.
 4. Salve com `Ctrl+S` (ou `Cmd+S` no macOS).
 
 ### 3. Use
