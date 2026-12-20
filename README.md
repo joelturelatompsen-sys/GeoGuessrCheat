@@ -51,6 +51,8 @@
 
 ## 🔧 Como funciona
 
+![Preview](./image.png)
+
 ```text
 ┌─────────────────────────────────────────────────────────────┐
 │  GeoGuessr carrega tiles do Street View                     │
@@ -81,4 +83,3 @@
 │  Painel flutuante (DOM)  │  │  google.maps.Marker 📍       │
 │  canto superior esquerdo │  │  no mapa de chute            │
 └──────────────────────────┘  └──────────────────────────────┘
-![Preview](./image.png)
