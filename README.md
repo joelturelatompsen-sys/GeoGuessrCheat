@@ -81,3 +81,4 @@
 │  Painel flutuante (DOM)  │  │  google.maps.Marker 📍       │
 │  canto superior esquerdo │  │  no mapa de chute            │
 └──────────────────────────┘  └──────────────────────────────┘
+![Preview](./image.png)
